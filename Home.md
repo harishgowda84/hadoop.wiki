@@ -36,7 +36,30 @@ HDFS: Storage problem
 Distributed file system
 
 MapReduce:
-Allows parallel and distributed prcoessing
+Allows parallel and distributed processing
+
+Hadoop Architecture:
+Master /Slave Architecure
+
+Namenode:
+Maintains and manages Datanodes
+Records metadata:information about data blocks: eg: location of blocks stored, size of the files, permissions
+Receives heart beat and block report from all datanodes
+
+Datanode:
+Slave daemons
+Stores actual data
+Serves read and write requests from the clients
+
+Secondary Namenode:
+  Performs checkpointing
+  Checkpointing is the process of combining edit logs with FsImage
+  Allows faster failover as it prevents edit logs from getting huge
+  Checkpointing happens periodically.
+
+
+
+
 
 
 
